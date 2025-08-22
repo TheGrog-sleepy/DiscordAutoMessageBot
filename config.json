@@ -1,0 +1,40 @@
+{
+  "token": "User-Token-Here",
+  "channels": [
+    {
+      "id": "CHANNEL_ID_1",
+      "message": "Your first message here",
+      "interval_min_minutes": 15,
+      "interval_max_minutes": 16,
+      "delay_before_first_send_seconds": 0
+    },
+    {
+      "id": "CHANNEL_ID_2",
+      "message": "Your second message here",
+      "interval_min_minutes": 30,
+      "interval_max_minutes": 35,
+      "delay_before_first_send_seconds": 10
+    },
+    {
+      "id": "CHANNEL_ID_3",
+      "message": "Your third message here",
+      "interval_min_minutes": 45,
+      "interval_max_minutes": 50,
+      "delay_before_first_send_seconds": 20
+    },
+    {
+      "id": "CHANNEL_ID_4",
+      "message": "Your fourth message here",
+      "interval_min_minutes": 60,
+      "interval_max_minutes": 65,
+      "delay_before_first_send_seconds": 30
+    },
+    {
+      "id": "CHANNEL_ID_5",
+      "message": "Your fifth message here",
+      "interval_min_minutes": 90,
+      "interval_max_minutes": 95,
+      "delay_before_first_send_seconds": 40
+    }
+  ]
+}
